@@ -18,7 +18,7 @@ cd LCD_I2C
 patch -p1 < ../LiquidCrystal_i2c.patch
 ```
 
-HOWTO. *After that, simply use one of the library's example or include the library at begin of your sketch:*
+HOWTO. *After that, simply use one of the library's examples or include the library at begin of your sketch:*
 
 ```
 ...
