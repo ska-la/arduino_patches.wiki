@@ -15,9 +15,15 @@ PREREQUISITE. *I tried to use bundle of SD and Ethernet cards on Arduino Nano v.
 
 *I thought that software support of SD/TF card can resolve a problem of SD and "ethernet" libraries collisions. But it's realized only for Mega boards.*
 
-ESSENTIAL. *The patch contains an amendment to Sd2Card.h file, which allows you to use SD card module with other SPI modules like ethernet.*
+---
 
-HOWTO. *Download the patch and apply it:*
+ESSENTIAL. *The patch contains an amendment to Sd2Card.h file, which allows you to use SD card module with another SPI modules, like ethernet. Pin assignments are: 4-CS, 7-SCK, 8-MISO, 9-MOSI. My advise: don't change MISO and MOSI pins assignments if you don't like my choice. This selection based on definitions in* SD/utility/Sd2PinMap.h *file. Pin 4 very often use as ChipSelect in many sketches of SD library and no sense to change it. Safest change is a pin 7 assignment. But i may mistake and you'll find out another pin assignments combinations which are applicable in the patch. If you have a time, go ahead!*
+
+**THE PATCH IS APPLICABLE SOLELY TO ARDUINO MINI, NANO & UNO BOARDS (BASED ON Atmega328 CHIP).**
+
+---
+
+HOWTO. *Download the patch, apply it and leave him there for reverse patch in the future:*
 
 ```
 cd ~/arduino-x.x.x/libraries/
@@ -26,10 +32,14 @@ cd SD/
 patch -p1 < ../SD_soft_atmega328.patch
 ```
 
+*After that simply test one of the SD library's examples.*
+
+---
+
 IMPORTANT. *Don't forget to unpatch when you intend to use SD library without an ethernet library.*
 
 
 ```
-cd SD/
+cd ~/arduino-x.x.x/libraries/SD/
 patch -p1 -R < ../SD_soft_atmega328.patch
 ```
