@@ -17,7 +17,7 @@ PREREQUISITE. *I tried to use bundle of SD and Ethernet cards on Arduino Nano v.
 
 ---
 
-ESSENTIAL. *The patch contains an amendment to Sd2Card.h file, which allows you to use SD card module with another SPI modules, like ethernet. Pin assignments are: 4-CS, 7-SCK, 8-MISO, 9-MOSI. My advise: don't change MISO and MOSI pins assignments if you don't like my choice. This selection based on definitions in* SD/utility/Sd2PinMap.h *file. Pin 4 very often use as ChipSelect in many sketches of SD library and no sense to change it. Safest change is a pin 7 assignment. But i may mistake and you'll find out another pin assignments combinations which are applicable in the patch. If you have a time, go ahead!*
+ESSENTIAL. *The patch contains an amendment to Sd2Card.h file, it allows you to use SD card module with another SPI modules, like ethernet. Pin assignments are: 4-CS, 7-SCK, 8-MISO, 9-MOSI. My advise: don't change MISO and MOSI pins assignments if you don't like my choice. This selection based on definitions in* SD/utility/Sd2PinMap.h *file. Pin 4 very often use as ChipSelect in many sketches of SD library and no sense to change it. Safest change is a pin 7 assignment. But i may mistake and you'll find out another pin assignments combinations which are applicable in the patch. If you have a time, go ahead!*
 
 **THE PATCH IS APPLICABLE SOLELY TO ARDUINO MINI, NANO & UNO BOARDS (BASED ON Atmega328 CHIP).**
 
