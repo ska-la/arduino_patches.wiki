@@ -1,6 +1,6 @@
 PREREQUISITE. *I tried to use bundle of SD and Ethernet cards on Arduino Nano v.3 (Atmega328 chip). First of all i tested EtherShield.. without of satisfaction. Then i tested EtherEncLib with same result. When i tested bundle of SD and Ethernet libraries on Arduino Mega (Atmega2560 chip) i understood that main problem is that both libraries use own SPI protocol realization. Once, when i looked through a SD library's header files, my attention was attracted to Sd2Card.h file. It contains definition of software support of SPI protocol for SD/TF cards.*
 
-```
+```c
 /**
  * Define MEGA_SOFT_SPI non-zero to use software SPI on Mega Arduinos.
  * Pins used are SS 10, MOSI 11, MISO 12, and SCK 13.
@@ -25,7 +25,7 @@ ESSENTIAL. *The patch contains an amendment to Sd2Card.h file, it allows you to 
 
 HOWTO. *Download the patch, apply it and leave him there for reverse patch in the future:*
 
-```
+```shell
 cd ~/arduino-x.x.x/libraries/
 cp ~/Downloads/SD_soft_atmega328.patch .
 cd SD/
@@ -36,10 +36,10 @@ patch -p1 < ../SD_soft_atmega328.patch
 
 ---
 
-IMPORTANT. *Don't forget to unpatch when you intend to use SD library without an ethernet library.*
+IMPORTANT. *Don't forget to roll back the patch when you intend to use SD library without an ethernet library.*
 
 
-```
+```shell
 cd ~/arduino-x.x.x/libraries/SD/
 patch -p1 -R < ../SD_soft_atmega328.patch
 ```
