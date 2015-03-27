@@ -1,4 +1,4 @@
-PREREQUISITE. *I tried to use bundle of SD and Ethernet cards on Arduino Nano v.3 (Atmega328 chip). First of all i tested EtherShield.. without of satisfaction. Then i tested EtherEncLib with same result. When i tested bundle of SD and Ethernet libraries on Arduino Mega (Atmega2560 chip) i understood that main problem is that both libraries use own SPI protocol realization. Once, when i looked through a SD library's header files, my attention was attracted to Sd2Card.h file. It contains definition of software support of SPI protocol for SD/TF cards.*
+**PREREQUISITE.** *I tried to use bundle of SD and Ethernet cards on Arduino Nano v.3 (Atmega328 chip). First of all i tested EtherShield.. without of satisfaction. Then i tested EtherEncLib with same result. When i tested bundle of SD and Ethernet libraries on Arduino Mega (Atmega2560 chip) i understood that main problem is that both libraries use own SPI protocol realization. Once, when i looked through a SD library's header files, my attention was attracted to Sd2Card.h file. It contains definition of software support of SPI protocol for SD/TF cards.*
 
 ```c
 /**
@@ -17,13 +17,13 @@ PREREQUISITE. *I tried to use bundle of SD and Ethernet cards on Arduino Nano v.
 
 ---
 
-ESSENTIAL. *The patch contains an amendment to Sd2Card.h file, it allows you to use SD card module with another SPI modules, like ethernet. Pin assignments are: 4-CS, 7-SCK, 8-MISO, 9-MOSI. My advise: don't change MISO and MOSI pins assignments if you don't like my choice. This selection based on definitions in* SD/utility/Sd2PinMap.h *file. Pin 4 very often is used as ChipSelect in many sketches of SD library and no sense to change it. Safest change is a pin 7 assignment. But i may mistake and you'll find out another pin assignments combinations which are applicable in the patch. If you have a time, go ahead!*
+**ESSENTIAL.** *The patch contains an amendment to Sd2Card.h file, it allows you to use SD card module with another SPI modules, like ethernet. Pin assignments are: 4-CS, 7-SCK, 8-MISO, 9-MOSI. My advise: don't change MISO and MOSI pins assignments if you don't like my choice. This selection based on definitions in* SD/utility/Sd2PinMap.h *file. Pin 4 very often is used as ChipSelect in many sketches of SD library and no sense to change it. Safest change is a pin 7 assignment. But i may mistake and you'll find out another pin assignments combinations which are applicable in the patch. If you have a time, go ahead!*
 
 **THE PATCH IS APPLICABLE SOLELY TO ARDUINO MINI, NANO & UNO BOARDS (BASED ON Atmega328 CHIP).**
 
 ---
 
-HOWTO. *Download the patch, apply it and leave him there for reverse patch in the future:*
+**HOWTO.** *Download the patch, apply it and leave him there for reverse patch in the future:*
 
 ```shell
 cd ~/arduino-x.x.x/libraries/
@@ -32,11 +32,13 @@ cd SD/
 patch -p1 < ../SD_soft_atmega328.patch
 ```
 
+*(if you can't do it, download the [patched file](https://github.com/ska-la/arduino_patches/wiki/Sd2Card.h), rename (!!--DON'T DELETE--!!) genuine file SD/utility/Sd2Card.h and copy patched file there)*
+
 *After that simply test one of the SD library's examples.*
 
 ---
 
-IMPORTANT. *Don't forget to roll back the patch when you intend to use SD library without an ethernet library.*
+**IMPORTANT.** *Don't forget to roll back the patch when you intend to use SD library without an ethernet library.*
 
 
 ```shell
