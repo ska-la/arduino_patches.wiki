@@ -32,7 +32,7 @@ cd SD/
 patch -p1 < ../SD_soft_atmega328.patch
 ```
 
-*(if you can't do it, download the [patched file](https://github.com/ska-la/arduino_patches/wiki/Sd2Card.h), rename (!!--DON'T DELETE--!!) genuine file SD/utility/Sd2Card.h and copy patched file there)*
+*(if you can't do it, download the [patched file](https://github.com/ska-la/arduino_patches/wiki/Sd2Card.h), rename (--!!!--DON'T DELETE--!!!--) genuine file SD/utility/Sd2Card.h and copy patched file on his place)*
 
 *After that simply test one of the SD library's examples.*
 
