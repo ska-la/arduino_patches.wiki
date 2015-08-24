@@ -1,4 +1,4 @@
-**PREREQUISITE.** *I tried to use bundle of SD and Ethernet cards on Arduino Nano v.3 (Atmega328 chip). First of all i tested EtherShield.. without of satisfaction. Then i tested EtherEncLib with same result. When i tested bundle of SD and Ethernet libraries on Arduino Mega (Atmega2560 chip) i understood that main problem is that both libraries use own SPI protocol realization. Once, when i looked through a SD library's header files, my attention was attracted to Sd2Card.h file. It contains definition of software support of SPI protocol for SD/TF cards.*
+**PREREQUISITE.** *I tried to use bundle of SD and Ethernet cards modules on Arduino Nano v.3 (Atmega328 chip). First of all i tested EtherShield library.. without of satisfaction. Then i tested EtherEncLib library with a same result. When i tested bundle of SD and Ethernet libraries on Arduino Mega (Atmega2560 chip) i understood that main problem is that both libraries use own SPI protocol implementation. Once, when i looked through a SD library's header files, my attention was attracted to Sd2Card.h file. It contains definition of software support of SPI protocol for SD/TF cards.*
 
 ```c
 /**
@@ -13,7 +13,7 @@
 
 ```
 
-*I thought that software support of SD/TF card can resolve a problem of SD and "ethernet" libraries collisions. But it's realized only for Mega boards.*
+*I thought that software support of SD/TF card can resolve a problem of SD and "ethernet" libraries collisions. But it's implemented only for Mega boards.*
 
 ---
 
