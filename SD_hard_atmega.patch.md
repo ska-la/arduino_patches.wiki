@@ -1,4 +1,4 @@
-**PREREQUISITE.** *Genuine Arduino IDE's SD library don't allow to use more spi devices at same time. Itself initializes a host behavior and spi bus speed(half available speed). Former it's offered to use a software implementation feature of SD library. It means to involve other pins for spi communication with SD/TF-card(look at SD_soft_atmega328.patch [wiki](https://github.com/ska-la/arduino_patches/wiki/SD_soft_atmega328.patch)). It's thought that's not a fairly relation to other libraries which use spi bus too. If user wants to use some spi devices at same time it must be implemented and work smoothly. But it's required minor hardware modifications.*
+**PREREQUISITE.** *Genuine Arduino IDE's SD library don't allow to use more spi devices at same time. Itself initializes a host behavior and spi bus speed(half available speed). Former it's offered to use a software implementation feature of SD library. It means to involve other pins for spi communication with SD/TF-card(look at [SD_soft_atmega328.patch wiki](https://github.com/ska-la/arduino_patches/wiki/SD_soft_atmega328.patch)). It's thought that's not a fairly relation to other libraries which use spi bus too. If user wants to use some spi devices at same time it must be implemented and work smoothly. But it's required minor hardware modifications.*
 
 ---
 
@@ -20,7 +20,7 @@ void setup() {
 
 *Hardware modifications look like:*
 
-<table width="75%" border="0"><tr>
+<table width="50%" border="0"><tr>
 <td width="10%"></td><td align="center"><img src="https://github.com/ska-la/arduino_patches/wiki/IMG_20150824_1.jpg"/></td><td width="10%"></td>
 <td width="10%"></td><td align="center"><img src="https://github.com/ska-la/arduino_patches/wiki/IMG_20150824_2.jpg"/></td><td width="10%"></td>
 <td width="10%"></td><td align="center"><img src="https://github.com/ska-la/arduino_patches/wiki/IMG_20150824_3.jpg"/></td><td width="10%"></td>
