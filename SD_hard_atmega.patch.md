@@ -20,10 +20,10 @@ void setup() {
 
 *Hardware modifications look like:*
 
-<table border="0"><tr>
-<td width="10%"></td><td align="center"><img src="https://github.com/ska-la/arduino_patches/wiki/IMG_20150824_1.jpg" width="75%" height="75%"/></td><td width="10%"></td>
-<td width="10%"></td><td align="center"><img src="https://github.com/ska-la/arduino_patches/wiki/IMG_20150824_2.jpg" width="75%" height="75%"/></td><td width="10%"></td>
-<td width="10%"></td><td align="center"><img src="https://github.com/ska-la/arduino_patches/wiki/IMG_20150824_3.jpg" width="75%" height="75%"/></td><td width="10%"></td>
+<table width="75%" border="0"><tr>
+<td width="10%"></td><td align="center"><img src="https://github.com/ska-la/arduino_patches/wiki/IMG_20150824_1.jpg" width="175" height="175"/></td><td width="10%"></td>
+<td width="10%"></td><td align="center"><img src="https://github.com/ska-la/arduino_patches/wiki/IMG_20150824_2.jpg" width="175" height="175"/></td><td width="10%"></td>
+<td width="10%"></td><td align="center"><img src="https://github.com/ska-la/arduino_patches/wiki/IMG_20150824_3.jpg" width="175" height="175"/></td><td width="10%"></td>
 </tr><tr>
 <td width="10%"></td><td align="center"><img src="https://github.com/ska-la/arduino_patches/wiki/IMG_20150824_4.jpg" width="75%" height="75%"/></td><td width="10%"></td>
 <td width="10%"></td><td align="center"><img src="https://github.com/ska-la/arduino_patches/wiki/IMG_20150824_5.jpg" width="75%" height="75%"/></td><td width="10%"></td>
