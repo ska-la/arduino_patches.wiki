@@ -25,8 +25,9 @@ void setup() {
 <td width="10%"></td><td align="center"><img src="https://github.com/ska-la/arduino_patches/wiki/IMG_20150824_2.jpg" width="400" height="300"/></td><td width="10%"></td>
 <td width="10%"></td><td align="center"><img src="https://github.com/ska-la/arduino_patches/wiki/IMG_20150824_3.jpg" width="400" height="300"/></td><td width="10%"></td>
 </tr><tr>
-<td width="10%"></td><td align="center"><img src="https://github.com/ska-la/arduino_patches/wiki/IMG_20150824_4.jpg" width="75%" height="75%"/></td><td width="10%"></td>
-<td width="10%"></td><td align="center"><img src="https://github.com/ska-la/arduino_patches/wiki/IMG_20150824_5.jpg" width="75%" height="75%"/></td><td width="10%"></td>
+<td width="10%"></td><td align="center"><img src="https://github.com/ska-la/arduino_patches/wiki/Schematic-1.png" width="90%" height="90%"/></td><td width="10%"></td>
+<td width="10%"></td><td align="center"><img src="https://github.com/ska-la/arduino_patches/wiki/IMG_20150824_4.jpg" width="90%" height="90%"/></td><td width="10%"></td>
+<td width="10%"></td><td align="center"><img src="https://github.com/ska-la/arduino_patches/wiki/IMG_20150824_5.jpg" width="90%" height="90%"/></td><td width="10%"></td>
 </tr></table>
 
 **THE PATCH IS APPLICABLE TO ALL ARDUINO BOARDS WHICH BASED ON ATmega328/1280/2560 CHIPS. MAY BE OTHER - DON'T TESTED!**
