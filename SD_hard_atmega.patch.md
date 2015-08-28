@@ -12,6 +12,7 @@
 void setup() {
   ...
   SPI.begin();
+  SPI.setClockDivider(SPI_CLOCK_DIV2);  //-- set max spi speed --
   SD.begin(4);
   lib.begin(ipaddr, macaddr);  //EtherEncLib use CS-pin 10 default
   ...
@@ -30,7 +31,7 @@ void setup() {
 <td width="10%"></td><td align="center"><img src="https://github.com/ska-la/arduino_patches/wiki/IMG_20150824_5.jpg" width="90%" height="90%"/></td><td width="10%"></td>
 </tr></table>
 
-**THE PATCH IS APPLICABLE TO ALL ARDUINO BOARDS WHICH BASED ON ATmega328/1280/2560 CHIPS. MAY BE OTHER - DON'T TESTED!**
+**THE PATCH IS APPLICABLE TO ALL ARDUINO BOARDS WHICH BASED ON ATmega328/1280/2560 CHIPS. MAY BE OTHER - DON'T TESTED! IT'S APPLICABLE TO ARDUINO IDE 1.0.X VERSIONS ---!!!---**
 
 ---
 
